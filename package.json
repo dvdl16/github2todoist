@@ -12,6 +12,6 @@
     "wrangler": "^4.161.0"
   },
   "dependencies": {
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.11"
   }
 }
